@@ -1,0 +1,35 @@
+/* 
+ * TRIBE EVENTS FIX - Aplicado SOMENTE na página /events
+ * Força eventos com fundo branco e texto preto
+ */
+
+/* Force Event List Rows to be WHITE and Text BLACK */
+.tribe-events-view .tribe-events-calendar-list__event-row,
+.tribe-events-view .tribe-events-calendar-list__event-row--featured,
+.tribe-events-view article.tribe-events-calendar-list__event {
+    background-color: #ffffff !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    border: none !important;
+}
+
+/* Force all text inside events to be BLACK */
+.tribe-events-view .tribe-events-calendar-list__event-row h3,
+.tribe-events-view .tribe-events-calendar-list__event-row a,
+.tribe-events-view .tribe-events-calendar-list__event-row span,
+.tribe-events-view .tribe-events-calendar-list__event-row time,
+.tribe-events-view .tribe-events-calendar-list__event-row p,
+.tribe-events-view .tribe-events-calendar-list__event-date-tag-daynum,
+.tribe-events-view .tribe-events-calendar-list__event-title-link {
+    color: #000000 !important;
+}
+
+/* Fix Dark Mode / Mobile Dark Defaults */
+@media (prefers-color-scheme: dark) {
+
+    .tribe-events-view .tribe-events-calendar-list__event-row,
+    .tribe-events-view .tribe-events-calendar-list__event-row--featured {
+        background-color: #ffffff !important;
+        color: #000000 !important;
+    }
+}
